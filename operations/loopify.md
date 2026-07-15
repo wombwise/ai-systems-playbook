@@ -1,4 +1,4 @@
-# Loopify Your Process
+# /loopify
 
 > **Purpose:** Turn a prompt you keep re-running by hand into a loop that runs itself: on a trigger, with a finish line it can prove, a stop rule so it can't run forever, and a memory file so each run remembers the last.
 > **Phase:** Operations · **Function:** Operations
